@@ -3,6 +3,7 @@
 Write a spark program with an interesting use case using text data as the input and program should have at least Two Spark Transformations and Two Spark Actions.  
 #Program:
 import org.apache.spark.{SparkConf, SparkContext}
+
 object lab2 {
 
   def main(args: Array[String]): Unit = {
@@ -22,6 +23,7 @@ object lab2 {
     pattern.saveAsTextFile("word count_output")
 
   }
+
 }
 # Screen shot:
 # Input:
