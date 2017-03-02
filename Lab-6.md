@@ -17,7 +17,6 @@ Image classification is done so that we can know the accuracy level of our train
 Write an Android application 
 1) Image classification (fuzzy) and object detection through the Spark API  
 2) Image classification/object detection using Clarifei API https://www.clarifai.com/api
-#Brief Description:
 #Screen shots:
 ##Home Screen:
 <img src="https://github.com/bharathkumarna/Big-Data-Analytics-and-Apps/blob/master/Lab-6/documentation/Home_screen.png" height=500>
