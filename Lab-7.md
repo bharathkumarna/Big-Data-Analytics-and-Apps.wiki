@@ -7,7 +7,7 @@ Write a TensorFlow program for the following Task
 2)Plot training cost using Matplotlib in python 
 #Brief Description:
 ##Dataset:
-The dataset was taken from the StatLib library which is maintained at Carnegie Mellon University.
+The dataset was taken from the StatLib library which is maintained at Carnegie Mellon University about concerns housing values in suburbs of Boston.
 
 **Attributes:**
 
