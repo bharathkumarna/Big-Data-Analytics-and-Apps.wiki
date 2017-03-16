@@ -34,8 +34,8 @@ Data - Climate Change 360 video related to project
 ## Treasure Hunt:
 For additional Feature, treasure hunt application is implemented.
 
-<img src="https://github.com/bharathkumarna/Big-Data-Analytics-and-Apps/blob/master/Lab-8/documentation/treasure-hunt1.png" height=500>
 <img src="https://github.com/bharathkumarna/Big-Data-Analytics-and-Apps/blob/master/Lab-8/documentation/treasure-hunt2.png" height=500>
+<img src="https://github.com/bharathkumarna/Big-Data-Analytics-and-Apps/blob/master/Lab-8/documentation/treasure-hunt1.png" height=500>
 
 ## Spatial Audio:
 @Override
