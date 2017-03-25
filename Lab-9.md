@@ -1,4 +1,4 @@
-# Lab Assignment 8:
+# Lab Assignment 9:
 # Question:
 Write a TensorFlow program for the following Task.  
 * Implement a CNN model for image classification for the datasets that you consider relevant to your project.
@@ -22,6 +22,18 @@ Develop a Web-based Application for Visual Question Answering that is relevant t
 * Question answering for images
 * Connect it to Clarifai API or Spark API 
 # Screenshot:
-
+## Intents:
+![](https://github.com/bharathkumarna/Big-Data-Analytics-and-Apps/blob/master/Lab-9/documentation/intents.png)
+## Heroku Deployment:
+![](https://github.com/bharathkumarna/Big-Data-Analytics-and-Apps/blob/master/Lab-9/documentation/heroku_deploy.png)
+## Build UI Locally:
+![](https://github.com/bharathkumarna/Big-Data-Analytics-and-Apps/blob/master/Lab-9/documentation/server_npm.png)
+## Home Screen:
+![](https://github.com/bharathkumarna/Big-Data-Analytics-and-Apps/blob/master/Lab-9/documentation/home%20screen.png)
+## Question Answering for Images:
+![](https://github.com/bharathkumarna/Big-Data-Analytics-and-Apps/blob/master/Lab-9/documentation/select_img.png)
+![](https://github.com/bharathkumarna/Big-Data-Analytics-and-Apps/blob/master/Lab-9/documentation/screen_clear.png)
+## Connection to Clarifai API:
+![](https://github.com/bharathkumarna/Big-Data-Analytics-and-Apps/blob/master/Lab-9/documentation/clarifai_api.png)
 
 
