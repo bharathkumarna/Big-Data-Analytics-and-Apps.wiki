@@ -7,8 +7,6 @@ Write a TensorFlow program for the following Task.
 # Screenshot:
 ## Image Data Set into MNIST Data Set:
 ![](https://github.com/bharathkumarna/Big-Data-Analytics-and-Apps/blob/master/Lab-8/documentation/image_to_mnist.png)
-## Training Data Set:
-![](https://github.com/bharathkumarna/Big-Data-Analytics-and-Apps/blob/master/Lab-8/documentation/training.png)
 ## CNN Model for Image Classification:
 ![](https://github.com/bharathkumarna/Big-Data-Analytics-and-Apps/blob/master/Lab-9/documentation/tensorflow.png)
 ## Tensor board:
